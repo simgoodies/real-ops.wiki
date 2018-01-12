@@ -10,11 +10,14 @@ As a < type of user >, I want < some goal > so that < some reason >.
 
 ### Events Coordinator
 * As an events coordinator, I want to apply to VATSIM Real Ops so that I can organize a real ops event for my FIR/ARTCC.
-* As an events coordinator, I want to organize a new real ops event so that it can be managed with VATSIM Real Ops
+* As an events coordinator, I want to organize a new real ops event so that it can be managed with VATSIM Real Ops.
+* As an events coordinator, I want to add flights, so that they can be booked by pilots.
 * As an events coordinator, I want to indicate what the involved airports are so that the event location is clear.
 * As an events coordinator, I want to provide event details, so that the event details are clear.
 * As an events coordinator, I want to manage a list of ATC members that are available, so that I can plan event staffing.
 * As an events coordinator, I want to assign staff positions to facilities, so that the controllers know where they are expected.
+* As an events coordinator, I want to add my roster so that staff members can interact with the event
 
 ### Controller
-* As a controller, I want to 
+* As a controller, I want to book a facility so that I can control what I like.
+* As a controller, I want to receive a confirmation of my booked position, so that I know I have been added to the line-up
