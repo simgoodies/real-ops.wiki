@@ -17,7 +17,11 @@ As a < type of user >, I want < some goal > so that < some reason >.
 * As an events coordinator, I want to manage a list of ATC members that are available, so that I can plan event staffing.
 * As an events coordinator, I want to assign staff positions to facilities, so that the controllers know where they are expected.
 * As an events coordinator, I want to add my roster so that staff members can interact with the event
+* As an events coordinator, I want to send out a schedule to all assigned controllers by mail, so that they can accept or deny the position.
+* As an events coordinator, I want to see up to what position a controller is willing to work, so that I can schedule staffing accordingly
 
 ### Controller
 * As a controller, I want to book a facility so that I can control what I like.
 * As a controller, I want to receive a confirmation of my booked position, so that I know I have been added to the line-up
+* As a controller, I want to receive a mail with the position I have been assigned to so that I can confirm it
+* As a controller, I want to see scheduled departure times of the aircraft so that I can prioritizes the aircrafts accordingly
