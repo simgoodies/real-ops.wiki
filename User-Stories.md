@@ -21,7 +21,7 @@ As a < type of user >, I want < some goal > so that < some reason >.
 * As an events coordinator, I want to see up to what position a controller is willing to work, so that I can schedule staffing accordingly
 
 ### Controller
-* As a controller, I want to book a facility so that I can control what I like.
+* As a controller, I want to show my controlling preference so that I have a higher chance of being assigned a position I like
 * As a controller, I want to receive a confirmation of my booked position, so that I know I have been added to the line-up
 * As a controller, I want to receive a mail with the position I have been assigned to so that I can confirm it
 * As a controller, I want to see scheduled departure times of the aircraft so that I can prioritizes the aircrafts accordingly
