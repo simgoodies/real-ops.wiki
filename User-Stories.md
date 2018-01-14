@@ -25,3 +25,4 @@ As a < type of user >, I want < some goal > so that < some reason >.
 * As a controller, I want to show my controlling preference so that I have a higher chance of being assigned a position I like
 * As a controller, I want to receive a mail with the position I have been assigned to so that I can confirm it
 * As a controller, I want to see scheduled departure times of the aircraft so that I can prioritizes the aircrafts accordingly
+* As a controller, I want to automatically see connected pilots with a booking so that I can see the proper priorization.
